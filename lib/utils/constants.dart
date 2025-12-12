@@ -80,4 +80,16 @@ class Constants {
       return DateFormat('h:mm a').format(time);
     }
   }
+
+  static bool isDangerousWeather(String condition) {
+    const dangerousConditions = [
+      'Thunderstorm',
+      'Tornado',
+      'Squall',
+      'Ash', 'Dust', 'Sand',
+      'Heavy rain',
+    ];
+
+    return dangerousConditions.contains(condition);
+  }
 }
